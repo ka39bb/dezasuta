@@ -19,6 +19,7 @@ header
     position: absolute;
     width: 100%;
     top: 30px;
+    z-index: 99999;
 }
 
 .header__nav ul{
@@ -346,12 +347,12 @@ gallery
     display: flex;
 }
 
-.gallery__list img{
+.gallery__list a{
     width: 20%;
 }
 
 @media screen and (max-width: 768px){
-    .gallery__list img{
+    .gallery__list a{
         width: 73.84%;
     }
 
@@ -485,4 +486,11 @@ to top
     position: fixed;
     bottom: 20px;
     right: 20px;
+}
+
+/*===========
+slick
+===========*/
+.slick-dots li button:before{
+    font-size: 10px;
 }
